@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Hasnain Javed</h1>
-<h3 align="center">A passionate MERN Stack Developer from Pakistan, specializing in Next.js</h3>
+<h1 align="center">Hasnain Javed</h1>
+<h3 align="center">MERN Stack Developer | Next.js Specialist | Lahore, Pakistan</h3>
 
 <img 
   align="right" 
@@ -10,17 +10,15 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=hasnain-coder793&label=Profile%20views&color=0e75b6&style=flat" alt="hasnain-coder793" /> </p>
 
-- 🚀 I'm a **MERN Stack Developer** and **Next.js expert**
+<h3 align="left">About Me</h3>
 
-- 🔭 I'm currently working on **full-stack apps with Next.js, TypeScript, Supabase and Firebase**
-
-- 🤖 I'm exploring **RAG (Retrieval-Augmented Generation) and AI-powered web apps**
-
-- 🌱 I'm currently learning **Framer Motion (an animation library for React)**
-
-- 📫 How to reach me: **hasnainjaved508@gmail.com**
-
-- ⚡ Fun fact: **I love diving deep into my work**
+- MERN Stack Developer with strong expertise in **Next.js, React and TypeScript**
+- Experienced in building scalable, production-ready web applications for real clients
+- Delivered projects including **admin dashboards, multi-tenant SaaS platforms, POS systems and blog CMS panels**
+- Skilled in backend integration with **Node.js, Express, MongoDB, Supabase and Firebase**
+- Builds AI-powered applications using **RAG (Retrieval-Augmented Generation)**
+- Works in professional team environments with Git workflows, pull requests and code reviews
+- Contact: **hasnainjaved508@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
